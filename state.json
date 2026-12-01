@@ -1,10 +1,6 @@
 {
   "posts": [
     {
-      "time": "2026-11-27T05:43:34.428068+07:00",
-      "content": "### 🔄 อัปเดต — BTC-Gold ย่อตัวเล็กน้อยหลังพุ่งแรง\n📌 เดิม: BTC $60,835 (+2.79%) ยืนเหนือ $60,000 | Gold $3,564.21 (+1.06%)\n🆕 ล่าสุด: BTC ย่อมาที่ $60,514 (+0.62%) ยังยืนเหนือ $60,000 ได้ | Gold ย่อลง $3,562 (-0.52%) ขณะ GLD ETF ร่วงแรง -4.03% ส่วนต่าง spot-ETF ยังกว้างผิดปกติ\n💡 กระทบ: ₿ แนวรับ $58,000-59,000 แนวต้าน $61,500 | 🥇 แนวรับ $3,550 แนวต้าน $3,614\n\n### 🆕 Dormant Supply พุ่ง สัญญาณ Bottoming แบบ Bear Market เก่า\nCoinDesk รายงาน BTC dormant supply (เหรียญไม่เคลื่อนไหวนาน) เพิ่มขึ้น พฤติกรรมคล้ายช่วง bottoming ของ bear market ในอดีต สะท้อน long-term holder เริ่มสะสมเงียบท่ามกลาง Extreme Fear\n💡 กระทบ: ₿ สัญญาณบวกระยะกลาง-ยาว แม้ sentiment ระยะสั้นยังกลัวหนัก (F&G 11)\n\n### 🆕 ช่องโหว่ Privacy: Micro-payment เปิดเผย IP Wallet ได้\nDeveloper พบว่าการส่ง payment จำนวนน้อยสามารถเปิดเผย IP address ของ wallet ได้ เพิ่มความกังวลด้าน privacy/security ของเครือข่าย Bitcoin\n💡 กระทบ: ₿ risk ด้าน technical/security ระยะสั้น ไม่กระทบราคาโดยตรง แต่กระทบความเชื่อมั่นระยะยาว\n\n## 🎯 สรุป\n📈 Trend: BTC sideways-up | Gold sideways\n⚠️ Risk: สูง — F&G 11 (Extreme Fear), GLD ETF ร่วงหนัก -4.03% ผิดปกติ, 10Y yield สูง 4.85%\n🎯 ภาพรวม: BTC พักฐานเหนือ $60,000 รอทดสอบแนวต้าน $61,500 ขณะสัญญาณ on-chain เริ่มบวกระยะยาว"
-    },
-    {
       "time": "2026-11-27T16:23:34.842169+07:00",
       "content": "### 🔄 อัปเดต — BTC-Gold พุ่งพร้อมกันแรง สวนทาง Extreme Fear\n📌 เดิม: BTC $60,514 (+0.62%) | Gold $3,562 (-0.52%)\n🆕 ล่าสุด: BTC ทะลุ $61,643 (+1.48%) ผ่านแนวต้าน $61,500 เดิม | Gold พุ่งแรง $3,663.51 (+2.78%) ทำ high ใหม่ ขณะ F&G ดิ่งลึกเหลือ 12 (Extreme Fear)\n💡 กระทบ: ₿ แนวรับ $59,000-60,000 แนวต้านใหม่ $62,000-63,000 | 🥇 แนวรับ $3,600 แนวต้าน $3,700\n\n### 🆕 GLD ETF ร่วงต่อเนื่อง ส่วนต่าง Spot-Paper Gold ขยายกว้าง\nGLD ETF -4.03% สวนทาง spot gold ที่พุ่ง +2.78% ชัดเจน สะท้อนแรงขาย paper gold หรือ redemption ขนาดใหญ่ ขณะ 10Y Yield แตะ 4.85% กดดัน real yield ต่อเนื่อง\n💡 กระทบ: 🥇 เสี่ยง volatility สูงระยะสั้น แนวรับ $3,600 | ₿ Yield สูงกดดัน risk asset โซน $60,000\n\n### 🔥 China เศรษฐกิจสองความเร็ว AI Boom หนุนกำไรโรงงานฟื้น\nCNBC รายงานกำไรอุตสาหกรรมจีนกลับมาโต หนุนจาก AI-related manufacturing/export แต่ consumption และอสังหาฯยังอ่อนแอ สะท้อน recovery ไม่ทั่วถึง\n💡 กระทบ: ₿ Sentiment บวกต่อ risk asset แนวรับ $60,000 | 🥇 Demand เอเชียยังหนุน safe haven\n\n## 🎯 สรุป\n📈 Trend: BTC uptrend | Gold uptrend\n⚠️ Risk: สูง — F&G 12 Extreme Fear สวนทางราคาขึ้นแรง + GLD ETF outflow ผิดปกติ เสี่ยง reversal เร็ว\n🎯 ภาพรวม: ทั้งคู่ขึ้นพร้อมกันท่ามกลางความกลัวสุดขีด ระวังแรงเทขายทำกำไรระยะสั้น"
     },
@@ -31,22 +27,13 @@
     {
       "time": "2026-12-01T19:12:56.844534+07:00",
       "content": "## 🔥 BREAKING — เงินเฟ้อยูโรโซนลดจากจุดสูงสุดรอบ 3 ปี แต่ ECB ยังจ่อขึ้นดอกเบี้ย\nเงินเฟ้อยุโรปชะลอตัวจากระดับสูงสุดในรอบ 3 ปี แต่ตลาดยังคาดการณ์ ECB อาจขึ้นอัตราดอกเบี้ยต่อ สาเหตุหลักมาจากวิกฤตราคาพลังงานที่ยืดเยื้อ เชื่อมโยงกับสงครามอิหร่านและความขัดแย้งรัสเซีย-ยูเครนที่ยังดำเนินต่อเนื่อง\n\n💡 กระทบ BTC: แรงกดดันทางอ้อมจาก DXY ที่อาจแข็งค่าต่อหาก ECB ขึ้นดอกเบี้ยช้ากว่า Fed สวนทาง — risk asset อาจเผชิญแรงขายต่อ แนวรับ $58,000-59,000 แนวต้าน $60,000-61,000 ยังสำคัญ\n💡 กระทบทอง: ความเสี่ยงภูมิรัฐศาสตร์ (สงคราม Iran + Russia-Ukraine) หนุน safe-haven demand แต่ rate hike risk จาก ECB อาจกดดันสวนทาง — จับตาแนวรับ $3,600 แนวต้าน $3,700 ท่ามกลางแรงดึงสองทาง\n\n🎯 ติดตามท่าที ECB meeting ถัดไป และสถานการณ์ความขัดแย้งตะวันออกกลางว่าจะบานปลายหรือคลี่คลาย — ตัวแปรหลักต่อราคาพลังงานและทองคำ"
+    },
+    {
+      "time": "2026-12-01T23:58:13.993226+07:00",
+      "content": "### 🔄 อัปเดต — BTC ทะยาน +3.18% ทวงคืน $60,700 หลังเดือนพฤศจิกายนเลวร้ายสุดนับแต่ 2022\n📌 เดิม: BTC $60,376 (+0.21%) | Gold $3,621.56 (-1.00%)\n🆕 ล่าสุด: BTC พุ่ง $60,726 (+3.18%) CoinDesk รายงานแตะ $61,000 ช่วงสั้น bounce จากเดือนที่แย่สุดในรอบ 3 ปี แต่ ETF outflows ต่อเนื่องวันที่ 9 ติดกัน — สัญญาณ bounce ยังไม่มั่นคง | Gold อ่อนตัว $3,600.19 (-0.60%) หลุดมาที่แนวรับพอดี GLD ETF ก็ร่วง -0.64% ตามทิศทาง spot\n💡 กระทบ: ₿ แนวรับ $58,000-59,000 แนวต้าน $60,000-61,000 | 🥇 แนวรับ $3,550-3,600 แนวต้าน $3,700\n\n### 🆕 Bitcoin Rebound บนน้ำแข็งบาง — สถาบันหยุดสะสม ETF ยังไหลออก\nCoinDesk ชี้ corporate treasury buying ชะลอตัว ขณะ ETF outflows ยังไม่หยุด แม้ราคาฟื้นตัวแรง สะท้อนว่าแรงซื้อจริงยังไม่กลับมา ความเสี่ยง false breakout สูง\n💡 กระทบ: ₿ ต้องจับตา volume ยืนยันเหนือ $61,000 ก่อนเชื่อ trend กลับตัว\n\n### 🆕 รัสเซียบล็อกการซื้อ Crypto จากนักลงทุนประเทศ \"ไม่เป็นมิตร\" 6 เดือน\nมาตรการ geopolitical risk เพิ่มเติม อาจกดดัน sentiment คริปโตฝั่งยุโรปตะวันออก แต่ผลกระทบวงกว้างจำกัด\n💡 กระทบ: ₿ แรงกดดันเล็กน้อยระยะสั้น ไม่กระทบ trend หลัก\n\n### 🆕 WisdomTree ได้ใบอนุญาต Crypto จากอังกฤษ\nสัญญาณบวกเชิง regulatory adoption ในยุโรป หนุน sentiment สถาบันระยะยาว\n💡 กระทบ: ₿ ปัจจัยบวกเชิงโครงสร้าง ไม่ส่งผลราคาทันที\n\n## 🎯 สรุป\n📈 Trend: BTC sideways-to-uptrend (bounce เสี่ยง) | Gold sideways (อ่อนตัวใกล้แนวรับ)\n⚠️ Risk: สูง — F&G ยังอยู่ Extreme Fear ที่ 12, DXY แข็งค่า 104.63 + Yield 5.05% กดดัน risk asset, ETF outflows ต่อเนื่อง\n🎯 ภาพรวม: BTC bounce แรงแต่ขาดแรงหนุนสถาบันจริง ต้องรอ breakout ยืนยันเหนือ $61,000 ก่อนมั่นใจ ส่วน Gold พักฐานที่แนวรับ $3,600 รอสัญญาณต่อ"
     }
   ],
   "posted_urls": [
-    "https://www.marketwatch.com/story/falling-wages-soaring-energy-prices-and-inflation-its-beginning-to-look-a-lot-like-the-1970s-d645cbca?mod=mw_rss_topstories",
-    "https://www.marketwatch.com/story/fed-minutes-coming-this-week-could-give-markets-important-clues-about-future-rate-hikes-31bfba5b?mod=mw_rss_topstories",
-    "https://www.marketwatch.com/story/corporate-america-has-never-been-this-upbeat-about-future-profits-fbaf8cd9?mod=mw_rss_topstories",
-    "https://www.cnbc.com/2026/10/05/aging-population-moodys-public-finances.html",
-    "https://www.coindesk.com/markets/2026/10/05/bitcoin-zooms-toward-usd87-000-nearly-setting-an-eight-month-high-then-reverses",
-    "https://www.coindesk.com/markets/2026/10/05/ether-s-bitcoin-beating-q3-rally-came-with-a-catch-liquidity-thinned",
-    "https://www.cnbc.com/2026/10/05/don-davis-prediction-market-candidate-trading.html",
-    "https://www.marketwatch.com/story/trump-is-promising-90-medicare-rebate-checks-ahead-of-the-midterms-heres-the-hidden-cost-14b7e2ce?mod=mw_rss_topstories",
-    "https://www.marketwatch.com/story/ai-chatbots-recommend-shopping-at-walmart-over-just-about-anywhere-else-analysts-find-9483b266?mod=mw_rss_topstories",
-    "https://www.coindesk.com/policy/2026/10/05/u-s-cftc-joins-sec-in-proposing-crypto-regulations-though-spot-market-gap-lingers",
-    "https://www.cnbc.com/2026/10/06/world-bank-east-asia-growth-inflation-ai-exports-.html",
-    "https://www.coindesk.com/markets/2026/10/06/bitcoin-keeps-getting-rejected-at-usd87-000-as-stocks-hover-near-records",
-    "https://www.cnbc.com/2026/10/06/trade-deficit-hits-105point6-billion-widest-since-just-before-trump-tariffs-enacted-last-year.html",
     "https://www.marketwatch.com/story/trump-accounts-could-force-maga-children-to-own-new-york-times-stock-46177c96?mod=mw_rss_topstories",
     "https://www.marketwatch.com/story/marvell-just-impressed-wall-street-with-good-numbers-plus-a-better-story-57fbbf23?mod=mw_rss_topstories",
     "https://www.marketwatch.com/story/how-metas-stock-can-surge-to-1-000-according-to-the-biggest-bull-on-wall-street-a91afff3?mod=mw_rss_topstories",
@@ -533,21 +520,22 @@
     "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
     "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
     "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-    "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+    "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+    "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+    "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+    "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+    "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+    "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+    "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+    "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+    "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+    "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
+    "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+    "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+    "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+    "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider"
   ],
   "price_history": [
-    {
-      "btc": {
-        "price": 60254,
-        "change_24h": 2.999818033504914,
-        "volume_24h": 60545027588.26692
-      },
-      "gold": {
-        "price": 3556.61,
-        "change_24h": 1.2634545134348523
-      },
-      "timestamp": "2026-11-21T20:04:19.649117+00:00"
-    },
     {
       "btc": {
         "price": 60227,
@@ -1111,6 +1099,18 @@
         "change_24h": 0.5727088415213667
       },
       "timestamp": "2026-12-01T12:12:37.787255+00:00"
+    },
+    {
+      "btc": {
+        "price": 60726,
+        "change_24h": 3.177406020947762,
+        "volume_24h": 35928100489.49688
+      },
+      "gold": {
+        "price": 3600.19,
+        "change_24h": -0.6008104804645287
+      },
+      "timestamp": "2026-12-01T16:57:48.010276+00:00"
     }
   ],
   "last_alert": {
