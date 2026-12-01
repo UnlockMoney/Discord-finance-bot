@@ -1,10 +1,6 @@
 {
   "posts": [
     {
-      "time": "2026-11-26T16:08:06.249098+07:00",
-      "content": "### 🔄 อัปเดต — BTC ฟื้นต่อเนื่อง ทะลุ $60,800 แม้ sentiment ยังกลัว\n📌 เดิม: BTC ดีดกลับ $60,123 (+0.29%) F&G 13 (Extreme Fear)\n🆕 ล่าสุด: BTC พุ่งต่อ $60,835 (+2.79%) ยืนเหนือ $60,000 มั่นคงขึ้น | Gold บวกแรง $3,564.21 (+1.06%) ทั้งคู่เขียวพร้อมกัน แม้ F&G ยังอยู่โซน Extreme Fear ที่ 11\n💡 กระทบ: ₿ แนวต้าน $61,500 แนวรับ $58,000-59,000 | 🥇 แนวต้าน $3,614 (high เดิม)\n\n### 🔥 $7 พันล้าน Bitcoin Options หมดอายุศุกร์นี้ โครงสร้างเดิมพันต่างจากตุลาคมชัดเจน\nCoinDesk รายงานตลาด options ขนาดใหญ่ใกล้ expire ฝั่ง bet เปลี่ยนทิศจากเดือนก่อน อาจกระตุ้น volatility ช่วงสั้นก่อน-หลัง expiry\n💡 กระทบ: ₿ เสี่ยงผันผวนสูงรอบ expiry แนวรับ $58,000 แนวต้าน $61,500-62,000\n\n### 🆕 แฮกเกอร์เจาะเหมือง Bitcoin กว่า 1,000 เครื่อง ด้วยการปลอม Internet Route\nกลุ่มแฮกเกอร์ใช้เทคนิคปลอมเส้นทางอินเทอร์เน็ตขโมย hashpower จากเหมือง BTC พันกว่าเครื่องในเวลาไม่ถึงวินาที สะท้อนความเสี่ยงด้าน infrastructure security\n💡 กระทบ: ₿ กดดัน sentiment เครือข่ายระยะสั้น ไม่กระทบราคาตรง\n\n### 🆕 ร่างกฎหมายล็อก Bitcoin สำรองรัฐบาลสหรัฐฯ 20 ปี เข้าสู่สภาผู้แทนฯ\nร่าง Strategic Bitcoin Reserve ผ่านสู่ full House เพื่อล็อก BTC ที่รัฐบาลถืออยู่นาน 20 ปี สัญญาณ bullish เชิงนโยบายระยะยาว\n💡 กระทบ: ₿ บวกเชิง sentiment ระยะยาว แต่ยังต้องผ่านอีกหลายขั้นตอน\n\n## 🎯 สรุป\n📈 Trend: BTC sideways-to-uptrend | Gold uptrend\n⚠️ Risk: สูง — F&G ยัง Extreme Fear (11), options expiry ใหญ่ + tariff tension กดดัน macro\n🎯 ภาพรวม: BTC-Gold ดีดพร้อมกันแต่ตลาดยังกลัวหนัก จับตา $61,500 และ options expiry ศุกร์นี้"
-    },
-    {
       "time": "2026-11-27T05:43:34.428068+07:00",
       "content": "### 🔄 อัปเดต — BTC-Gold ย่อตัวเล็กน้อยหลังพุ่งแรง\n📌 เดิม: BTC $60,835 (+2.79%) ยืนเหนือ $60,000 | Gold $3,564.21 (+1.06%)\n🆕 ล่าสุด: BTC ย่อมาที่ $60,514 (+0.62%) ยังยืนเหนือ $60,000 ได้ | Gold ย่อลง $3,562 (-0.52%) ขณะ GLD ETF ร่วงแรง -4.03% ส่วนต่าง spot-ETF ยังกว้างผิดปกติ\n💡 กระทบ: ₿ แนวรับ $58,000-59,000 แนวต้าน $61,500 | 🥇 แนวรับ $3,550 แนวต้าน $3,614\n\n### 🆕 Dormant Supply พุ่ง สัญญาณ Bottoming แบบ Bear Market เก่า\nCoinDesk รายงาน BTC dormant supply (เหรียญไม่เคลื่อนไหวนาน) เพิ่มขึ้น พฤติกรรมคล้ายช่วง bottoming ของ bear market ในอดีต สะท้อน long-term holder เริ่มสะสมเงียบท่ามกลาง Extreme Fear\n💡 กระทบ: ₿ สัญญาณบวกระยะกลาง-ยาว แม้ sentiment ระยะสั้นยังกลัวหนัก (F&G 11)\n\n### 🆕 ช่องโหว่ Privacy: Micro-payment เปิดเผย IP Wallet ได้\nDeveloper พบว่าการส่ง payment จำนวนน้อยสามารถเปิดเผย IP address ของ wallet ได้ เพิ่มความกังวลด้าน privacy/security ของเครือข่าย Bitcoin\n💡 กระทบ: ₿ risk ด้าน technical/security ระยะสั้น ไม่กระทบราคาโดยตรง แต่กระทบความเชื่อมั่นระยะยาว\n\n## 🎯 สรุป\n📈 Trend: BTC sideways-up | Gold sideways\n⚠️ Risk: สูง — F&G 11 (Extreme Fear), GLD ETF ร่วงหนัก -4.03% ผิดปกติ, 10Y yield สูง 4.85%\n🎯 ภาพรวม: BTC พักฐานเหนือ $60,000 รอทดสอบแนวต้าน $61,500 ขณะสัญญาณ on-chain เริ่มบวกระยะยาว"
     },
@@ -31,10 +27,13 @@
     {
       "time": "2026-12-01T11:21:37.341470+07:00",
       "content": "### 🔄 อัปเดต — BTC ทวงคืน $60,000 ได้ แต่ Gold ย่อแรงสวนทาง GLD ETF\n📌 เดิม: BTC $59,367 (+1.06%) | Gold $3,645.53 (+0.05%)\n🆕 ล่าสุด: BTC ขยับขึ้น $60,376 (+0.21%) ยืนเหนือ $60,000 ได้ชั่วคราว | Gold ร่วง $3,621.56 (-1.00%) หลุด high แต่ GLD ETF กลับพุ่ง +2.87% ส่วนต่าง spot-paper ผิดปกติ ชี้แรงซื้อสถาบันยังแรง | F&G ลึกขึ้นเหลือ 12 (Extreme Fear) | DXY แข็งขึ้น 104.35 (+0.52%) กดดันทั้งคู่\n💡 กระทบ: ₿ แนวรับ $58,000-59,000 แนวต้าน $60,000-61,000 | 🥇 แนวรับ $3,600 แนวต้าน $3,700\n\n### 🆕 Claude AI เจอช่องโหว่ cryptography ใหม่ แต่ BTC/ETH ยังปลอดภัย\nCoinDesk รายงาน Anthropic's Claude ค้นพบวิธีโจมตีระบบเข้ารหัสแบบใหม่ นักวิจัยยืนยันยังไม่กระทบ Bitcoin/Ethereum จริง แต่จุดกระแสกังวลระยะยาวเรื่อง quantum/AI-security risk ต่อ crypto\n💡 กระทบ: ₿ sentiment เชิงลบระยะสั้นแม้ไม่กระทบ fundamentals | 🥇 ไม่กระทบตรง\n\n### 🆕 จีนคุมเข้มส่งออกหุ่นยนต์ AI และเงินทุนไหลออก\nCNBC รายงานจีนออกมาตรการจำกัดส่งออกหุ่นยนต์ humanoid ระดับสูง พร้อมคุมเข้มการลงทุนไหลออก สะท้อนความตึงเครียดการค้าสหรัฐ-จีนรอบใหม่ หนุน risk-off และ DXY แข็งค่า\n💡 กระทบ: 🥇 ทองได้ safe-haven demand หนุนจาก geopolitical risk แม้ระยะสั้นย่อ | ₿ เสี่ยง sentiment ลบตาม risk-off assets\n\n## 🎯 สรุป\n📈 Trend: BTC sideways (แกว่งรอบ $60,000) | Gold sideways-to-down (ย่อจาก high)\n⚠️ Risk: สูง — F&G Extreme Fear 12, DXY/Yield แข็งกดดันทั้งคู่, geopolitical tension จีน-สหรัฐเพิ่ม\n🎯 ภาพรวม: ตลาดยังผันผวนในกรอบแคบ รอสัญญาณชัดก่อนเลือกทิศทาง ระวัง breakout ทั้งสองด้าน"
+    },
+    {
+      "time": "2026-12-01T19:12:56.844534+07:00",
+      "content": "## 🔥 BREAKING — เงินเฟ้อยูโรโซนลดจากจุดสูงสุดรอบ 3 ปี แต่ ECB ยังจ่อขึ้นดอกเบี้ย\nเงินเฟ้อยุโรปชะลอตัวจากระดับสูงสุดในรอบ 3 ปี แต่ตลาดยังคาดการณ์ ECB อาจขึ้นอัตราดอกเบี้ยต่อ สาเหตุหลักมาจากวิกฤตราคาพลังงานที่ยืดเยื้อ เชื่อมโยงกับสงครามอิหร่านและความขัดแย้งรัสเซีย-ยูเครนที่ยังดำเนินต่อเนื่อง\n\n💡 กระทบ BTC: แรงกดดันทางอ้อมจาก DXY ที่อาจแข็งค่าต่อหาก ECB ขึ้นดอกเบี้ยช้ากว่า Fed สวนทาง — risk asset อาจเผชิญแรงขายต่อ แนวรับ $58,000-59,000 แนวต้าน $60,000-61,000 ยังสำคัญ\n💡 กระทบทอง: ความเสี่ยงภูมิรัฐศาสตร์ (สงคราม Iran + Russia-Ukraine) หนุน safe-haven demand แต่ rate hike risk จาก ECB อาจกดดันสวนทาง — จับตาแนวรับ $3,600 แนวต้าน $3,700 ท่ามกลางแรงดึงสองทาง\n\n🎯 ติดตามท่าที ECB meeting ถัดไป และสถานการณ์ความขัดแย้งตะวันออกกลางว่าจะบานปลายหรือคลี่คลาย — ตัวแปรหลักต่อราคาพลังงานและทองคำ"
     }
   ],
   "posted_urls": [
-    "https://www.coindesk.com/business/2026/10/03/blackrock-offers-a-glimpse-of-how-tokenization-may-change-your-investment-portfolio",
     "https://www.marketwatch.com/story/falling-wages-soaring-energy-prices-and-inflation-its-beginning-to-look-a-lot-like-the-1970s-d645cbca?mod=mw_rss_topstories",
     "https://www.marketwatch.com/story/fed-minutes-coming-this-week-could-give-markets-important-clues-about-future-rate-hikes-31bfba5b?mod=mw_rss_topstories",
     "https://www.marketwatch.com/story/corporate-america-has-never-been-this-upbeat-about-future-profits-fbaf8cd9?mod=mw_rss_topstories",
@@ -533,21 +532,10 @@
     "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
     "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
     "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-    "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+    "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+    "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
   ],
   "price_history": [
-    {
-      "btc": {
-        "price": 58802,
-        "change_24h": -4.439767195934047,
-        "volume_24h": 71225373067.78644
-      },
-      "gold": {
-        "price": 3530.57,
-        "change_24h": -0.9699044925889047
-      },
-      "timestamp": "2026-11-21T13:00:14.450591+00:00"
-    },
     {
       "btc": {
         "price": 60254,
@@ -1111,10 +1099,22 @@
         "change_24h": -0.9980236527436065
       },
       "timestamp": "2026-12-01T04:21:13.449296+00:00"
+    },
+    {
+      "btc": {
+        "price": 61249,
+        "change_24h": 3.4670566858487906,
+        "volume_24h": 35946242447.96646
+      },
+      "gold": {
+        "price": 3653.57,
+        "change_24h": 0.5727088415213667
+      },
+      "timestamp": "2026-12-01T12:12:37.787255+00:00"
     }
   ],
   "last_alert": {
-    "breaking": "2026-11-19T02:35:09.990847+07:00",
+    "breaking": "2026-12-01T19:12:56.844534+07:00",
     "price": "2026-11-30T01:52:13.328631+07:00"
   }
 }
