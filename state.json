@@ -34,7 +34,6 @@
     }
   ],
   "posted_urls": [
-    "https://www.coindesk.com/business/2026/10/15/live-updates-bitcoin-back-under-usd81-000-as-ai-selloff-worsens",
     "https://www.cnbc.com/2026/10/15/chinese-spending-nearly-as-much-of-income-as-americans-on-healthcare.html",
     "https://www.marketwatch.com/story/pepsi-loses-more-ground-in-the-soda-wars-as-kfc-switches-to-coke-49b1ef53?mod=mw_rss_topstories",
     "https://www.coindesk.com/markets/2026/10/16/bitcoin-buyers-snap-up-a-brief-drop-below-usd80-000-as-asian-stocks-rebound",
@@ -533,21 +532,10 @@
     "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
     "https://www.coindesk.com/markets/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-usd1-and-warns-of-material-export-control-fines",
     "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
-    "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+    "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+    "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories"
   ],
   "price_history": [
-    {
-      "btc": {
-        "price": 59197,
-        "change_24h": -3.7223520169803828,
-        "volume_24h": 24482972340.256298
-      },
-      "gold": {
-        "price": 3647.3,
-        "change_24h": -0.2010100919179013
-      },
-      "timestamp": "2026-11-28T13:03:44.952195+00:00"
-    },
     {
       "btc": {
         "price": 59294,
@@ -1111,6 +1099,18 @@
         "change_24h": -0.5463199058118775
       },
       "timestamp": "2026-12-10T14:59:18.768082+00:00"
+    },
+    {
+      "btc": {
+        "price": 47395,
+        "change_24h": -6.936644674610315,
+        "volume_24h": 37783761799.27032
+      },
+      "gold": {
+        "price": 3703.1,
+        "change_24h": -1.4569477351042799
+      },
+      "timestamp": "2026-12-10T18:56:43.331453+00:00"
     }
   ],
   "last_alert": {
